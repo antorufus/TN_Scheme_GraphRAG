@@ -1,0 +1,7 @@
+.env
+.venv/
+.tnenv/
+__pycache__/
+*.pyc
+.DS_Store
+data/live*.json
